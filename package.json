@@ -1,0 +1,14 @@
+{
+  "name": "brim-management-system",
+  "version": "2.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "nodemailer": "^7.0.6"
+  }
+}
